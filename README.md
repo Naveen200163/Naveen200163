@@ -17,8 +17,8 @@
 I am a **Python Full Stack Developer** based in **Chennai, India**, focused on building secure, scalable, and maintainable web applications. With hands-on experience across backend architecture, relational database design, and responsive frontend development, I enjoy turning practical problems into production-ready software.
 
 - **Primary Focus:** Full-stack web development using **Python, Django, React, and SQL**.
-- **Flagship Project:** **[TrackATS](https://github.com/Naveen200163/TrackATS-Job-Tracker)** — A full-stack Job Application Tracker & automated ATS Resume Matcher deployed live on PythonAnywhere.
-- **Engineering Strengths:** RESTful APIs, relational data modeling, user-isolated authentication, and clean UI design.
+- **Live Flagship Projects:** **[TrackATS](https://github.com/Naveen200163/TrackATS-Job-Tracker)** (Automated ATS Resume Matcher & Job Tracker) and **[BillCraft](https://github.com/Naveen200163/BillCraft-GST-Invoice)** (GST-Compliant Tax Invoice & PDF Billing System), both deployed live on PythonAnywhere.
+- **Engineering Strengths:** RESTful APIs, relational data modeling, PDF document generation, user-isolated authentication, and clean UI design.
 
 ---
 
@@ -36,6 +36,7 @@ I am a **Python Full Stack Developer** based in **Chennai, India**, focused on b
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=FACC15)
 ![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
+![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-0F172A?style=for-the-badge&logo=bootstrap&logoColor=A855F7)
 
 **Databases & DevOps**  
 ![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-0F172A?style=for-the-badge&logo=oracle&logoColor=EF4444)
@@ -75,6 +76,9 @@ I am a **Python Full Stack Developer** based in **Chennai, India**, focused on b
     <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" />
   </a>
   <a href="https://naveen200163.pythonanywhere.com" target="_blank">
-    <img src="https://img.shields.io/badge/Live_Portfolio_App-000080?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Live App" />
+    <img src="https://img.shields.io/badge/TrackATS_Live-000080?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="TrackATS Live" />
+  </a>
+  <a href="https://billcraft.pythonanywhere.com" target="_blank">
+    <img src="https://img.shields.io/badge/BillCraft_Live-000080?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="BillCraft Live" />
   </a>
 </p>
