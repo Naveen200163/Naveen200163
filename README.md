@@ -48,13 +48,12 @@ I am a **Python Full Stack Developer** based in **Chennai, India**, focused on b
 ---
 
 ### Featured Projects
-
 | Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **TrackATS** | Full-stack Job Application Tracker with PDF resume parsing, automated ATS match scoring, missing keyword detection, and CSV export. | `Python` `Django` `Tailwind CSS` `pypdf` `SQLite` | [Live Demo](https://naveen200163.pythonanywhere.com) \| [Source Code](https://github.com/Naveen200163/TrackATS-Job-Tracker) |
+| **BillCraft** | GST-compliant Tax Invoice Generator with automated CGST/SGST & IGST calculation, Night/Day mode UI, and ReportLab PDF export. | `Python` `Django` `Bootstrap 5` `ReportLab` `SQLite` | [Live Demo](https://billcraft.pythonanywhere.com) \| [Source Code](https://github.com/Naveen200163/BillCraft-GST-Invoice) |
 | **ECOM Platform** | Multi-module e-commerce web application featuring user authentication, product catalog management, dynamic cart, and order tracking. | `Python` `Django` `HTML5` `CSS3` `SQL` | [GitHub Profile](https://github.com/Naveen200163) |
 | **SnapVault** | Photography portfolio application with automated EXIF camera metadata extraction (ISO, aperture, shutter speed) and dark-mode galleries. | `Python` `Django` `JavaScript` `SQLite` | [GitHub Profile](https://github.com/Naveen200163) |
-| **React CRUD Suite** | Single-page frontend applications built with React Hooks, React Router, Axios API integration, and real-time toast notifications. | `React` `JavaScript` `Axios` `CSS3` | [GitHub Profile](https://github.com/Naveen200163) |
 
 ---
 
