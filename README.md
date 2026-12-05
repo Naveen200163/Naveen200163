@@ -1,85 +1,81 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+Naveen+Kumar+%F0%9F%91%8B;Python+Full+Stack+Developer;Building+Scalable+Web+Apps+with+Django+%26+React" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Naveen+Kumar;Python+Full+Stack+Developer;Building+Scalable+Web+Apps+with+Django+%26+React" alt="Typing Header" />
 </div>
 
 <p align="center">
-  <a href="https://github.com/Naveen200163">
-    <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" />
-  </a>
-  <a href="https://github.com/Naveen200163?tab=repositories">
-    <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-0F172A?style=for-the-badge&logo=codeforces&logoColor=22D3EE" />
-  </a>
+  <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" />
+  <img src="https://img.shields.io/badge/Role-Python%20Full%20Stack%20Developer-000080?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Role" />
   <a href="mailto:naveenkumar20016382@gmail.com">
-    <img src="https://img.shields.io/badge/Open%20To-Software%20Developer%20Roles-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399" />
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Status" />
   </a>
 </p>
 
 ---
 
-###  About Me
+### About Me
 
-I'm a **Python Full Stack Developer** from **Chennai, Tamil Nadu**, passionate about turning real-world ideas into clean, secure, and user-centric web applications. From designing relational databases and RESTful APIs to crafting responsive dark-mode frontends, I enjoy building end-to-end software solutions.
+I am a **Python Full Stack Developer** based in **Chennai, India**, focused on building secure, scalable, and maintainable web applications. With hands-on experience across backend architecture, relational database design, and responsive frontend development, I enjoy turning practical problems into production-ready software.
 
-- 🔭 **Currently Building:** [TrackATS](https://github.com/Naveen200163/TrackATS-Job-Tracker) — An automated ATS Resume Matcher & Job Application Tracker.
--  **Deepening Skills In:** Django REST Framework (DRF), React Architecture, and Cloud Deployment.
--  **Core Strengths:** Backend Logic, SQL Query Optimization, REST APIs, and Clean UI/UX.
+- **Primary Focus:** Full-stack web development using **Python, Django, React, and SQL**.
+- **Flagship Project:** **[TrackATS](https://github.com/Naveen200163/TrackATS-Job-Tracker)** — A full-stack Job Application Tracker & automated ATS Resume Matcher deployed live on PythonAnywhere.
+- **Engineering Strengths:** RESTful APIs, relational data modeling, user-isolated authentication, and clean UI design.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 **Backend & Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DjangoREST](https://img.shields.io/badge/Django%20REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
+![Django](https://img.shields.io/badge/Django-0F172A?style=for-the-badge&logo=django&logoColor=34D399)
+![Django REST Framework](https://img.shields.io/badge/Django_REST-0F172A?style=for-the-badge&logo=django&logoColor=38BDF8)
+![Java](https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=F59E0B)
 
 **Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=F97316)
+![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=FACC15)
+![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
 
-**Databases & Deployment**  
-![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+**Databases & DevOps**  
+![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-0F172A?style=for-the-badge&logo=oracle&logoColor=EF4444)
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=38BDF8)
+![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=for-the-badge&logo=sqlite&logoColor=94A3B8)
+![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316)
+![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS_Code-0F172A?style=for-the-badge&logo=visual-studio-code&logoColor=38BDF8)
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
-| Project | Description | Tech Stack | Links |
+| Project | Overview | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **TrackATS** | Full-stack Job Application Tracker with PDF resume parsing, automated ATS match scoring, missing keyword analysis, and CSV export. | `Python` `Django` `Tailwind CSS` `pypdf` | [GitHub Repo](https://github.com/Naveen200163/TrackATS-Job-Tracker) • [Live Demo](https://naveen200163.pythonanywhere.com) |
-| **ECOM Platform** | Multi-module e-commerce web application featuring user authentication, product catalog, dynamic cart, and order management. | `Python` `Django` `HTML/CSS` `SQL` | [GitHub Profile](https://github.com/Naveen200163) |
-| **SnapVault** | Street & night photography portfolio with automated EXIF camera metadata extraction and dark-mode gallery views. | `Python` `Django` `JavaScript` `SQLite` | [GitHub Profile](https://github.com/Naveen200163) |
+| **TrackATS** | Full-stack Job Application Tracker with PDF resume parsing, automated ATS match scoring, missing keyword detection, and CSV export. | `Python` `Django` `Tailwind CSS` `pypdf` `SQLite` | [Live Demo](https://naveen200163.pythonanywhere.com) \| [Source Code](https://github.com/Naveen200163/TrackATS-Job-Tracker) |
+| **ECOM Platform** | Multi-module e-commerce web application featuring user authentication, product catalog management, dynamic cart, and order tracking. | `Python` `Django` `HTML5` `CSS3` `SQL` | [GitHub Profile](https://github.com/Naveen200163) |
+| **SnapVault** | Photography portfolio application with automated EXIF camera metadata extraction (ISO, aperture, shutter speed) and dark-mode galleries. | `Python` `Django` `JavaScript` `SQLite` | [GitHub Profile](https://github.com/Naveen200163) |
+| **React CRUD Suite** | Single-page frontend applications built with React Hooks, React Router, Axios API integration, and real-time toast notifications. | `React` `JavaScript` `Axios` `CSS3` | [GitHub Profile](https://github.com/Naveen200163) |
 
 ---
 
-### GitHub Analytics
+### GitHub Activity
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Naveen200163&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=22D3EE&text_color=CBD5E1" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveen200163&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" />
+  <img src="https://streak-stats.demolab.com?user=Naveen200163&theme=tokyonight&hide_border=true&background=0F172A&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B" alt="Contribution Streak" />
 </div>
 
 ---
 
-### 🤝 Connect With Me
+### Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
   <a href="mailto:naveenkumar20016382@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" />
   </a>
-  <a href="https://github.com/Naveen200163">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://naveen200163.pythonanywhere.com" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio_App-000080?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Live App" />
   </a>
 </p>
